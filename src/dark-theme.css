@@ -1,0 +1,380 @@
+:root[data-theme="dark"] {
+  color: #dce7f7;
+  background: #050910;
+  --navy: #080d16;
+  --surface: #0d1624;
+  --surface-raised: #111e2e;
+  --surface-soft: #0a1320;
+  --blue: #2f7df6;
+  --blue-bright: #58a6ff;
+  --blue-soft: rgba(47, 125, 246, .16);
+  --muted: #7f91aa;
+  --border: #1d2a3d;
+  --red: #ff5570;
+  --amber: #ffb64d;
+  --green: #31e7a1;
+}
+
+:root[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at 82% 8%, rgba(36, 110, 235, .12), transparent 28rem),
+    #050910;
+  color: #dce7f7;
+}
+
+:root[data-theme="dark"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .28;
+  background-image:
+    linear-gradient(rgba(69, 158, 255, .025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 158, 255, .025) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+@scope ([data-theme="dark"]) {
+.app {
+  background: transparent;
+}
+
+.sidebar {
+  border-right: 1px solid #19263a;
+  background:
+    linear-gradient(180deg, rgba(19, 31, 49, .82), rgba(6, 11, 19, .98)),
+    url("/cyber-hacker.svg") center bottom / 290px auto no-repeat;
+  box-shadow: 16px 0 48px rgba(0, 0, 0, .22);
+}
+
+.brand-icon,
+.primary-button,
+.scan-control button {
+  background: linear-gradient(135deg, #2f7df6, #1ed6a1);
+  box-shadow: 0 8px 24px rgba(35, 132, 245, .22);
+}
+
+.brand strong {
+  color: #f3f8ff;
+}
+
+.brand span,
+.nav-label,
+.profile span,
+.system-card small {
+  color: #657891;
+}
+
+.sidebar nav button {
+  color: #8292a9;
+}
+
+.sidebar nav button:hover,
+.sidebar nav button.active {
+  color: #eef6ff;
+  background: linear-gradient(90deg, rgba(47, 125, 246, .19), rgba(47, 125, 246, .04));
+}
+
+.sidebar nav button.active {
+  box-shadow: inset 3px 0 #39e2ac;
+}
+
+.system-card,
+.profile {
+  border-color: #20304a;
+}
+
+.system-card {
+  background: rgba(11, 21, 34, .88);
+  backdrop-filter: blur(12px);
+}
+
+.avatar {
+  background: linear-gradient(135deg, #285aa9, #1b8f72);
+}
+
+main {
+  background:
+    linear-gradient(180deg, rgba(8, 15, 26, .74), rgba(5, 9, 16, .96)),
+    url("/cyber-hacker.svg") right 72px / min(760px, 55vw) auto no-repeat;
+  background-attachment: fixed;
+}
+
+.topbar {
+  border-bottom-color: #1a2638;
+  background: rgba(7, 13, 22, .82);
+  backdrop-filter: blur(18px);
+}
+
+h1,
+h2,
+h3,
+.metrics strong,
+.score-ring span {
+  color: #edf5ff;
+}
+
+.eyebrow,
+.text-button {
+  color: #5ea2ff;
+}
+
+.icon-button {
+  border-color: #25334a;
+  color: #9cb0ca;
+  background: #0d1725;
+}
+
+.icon-button svg {
+  stroke: #93a9c4;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 150px;
+  padding: 26px 28px;
+  overflow: hidden;
+  border: 1px solid #1c2c42;
+  border-radius: 16px;
+  background:
+    linear-gradient(90deg, rgba(7, 16, 28, .98) 22%, rgba(7, 16, 28, .62) 62%, rgba(7, 16, 28, .26)),
+    url("/cyber-hacker.svg") right center / cover no-repeat;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .22);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #31e7a1, #2f7df6, transparent);
+  opacity: .7;
+}
+
+.hero p,
+.metrics span,
+.metrics small,
+.panel-heading .eyebrow,
+.analysis-result p,
+.source-list p,
+.table-row,
+.table-row>div small {
+  color: #8193ac;
+}
+
+.live-badge {
+  color: #4fffb8;
+  text-shadow: 0 0 18px rgba(49, 231, 161, .35);
+}
+
+.live-badge i {
+  background: #31e7a1;
+  box-shadow: 0 0 0 5px rgba(49, 231, 161, .08), 0 0 16px #31e7a1;
+}
+
+.hero-score>div:last-child strong {
+  color: #ffbd63;
+}
+
+.hero-score>div:last-child span {
+  color: #7f91aa;
+}
+
+.score-ring {
+  background:
+    radial-gradient(circle at center, #0d1624 55%, transparent 57%),
+    conic-gradient(#ffb64d 82%, #233148 0);
+  box-shadow: 0 0 30px rgba(255, 182, 77, .12);
+}
+
+.score-ring small {
+  color: #7f91aa;
+}
+
+.metrics article,
+.panel {
+  border-color: #1c293d;
+  background:
+    linear-gradient(145deg, rgba(17, 30, 46, .96), rgba(10, 19, 32, .96));
+  box-shadow: 0 14px 35px rgba(0, 0, 0, .18);
+}
+
+.metrics article {
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.metrics article:hover {
+  transform: translateY(-2px);
+  border-color: #2a4770;
+}
+
+.metric-icon.red {
+  color: #ff5570;
+  background: rgba(255, 85, 112, .13);
+}
+
+.metric-icon.amber {
+  color: #ffb64d;
+  background: rgba(255, 182, 77, .13);
+}
+
+.metric-icon.blue {
+  color: #58a6ff;
+  background: rgba(47, 125, 246, .14);
+}
+
+.metric-icon.green {
+  color: #31e7a1;
+  background: rgba(49, 231, 161, .13);
+}
+
+.model-tag {
+  color: #83bdff;
+  background: rgba(47, 125, 246, .14);
+  border: 1px solid rgba(88, 166, 255, .15);
+}
+
+.scanner-panel label {
+  color: #91a3ba;
+}
+
+.scan-control {
+  border-color: #293951;
+  background: #080f19;
+}
+
+.scan-control:focus-within {
+  border-color: #4a91f4;
+  box-shadow: 0 0 0 3px rgba(47, 125, 246, .14), 0 0 22px rgba(47, 125, 246, .08);
+}
+
+.scan-control input {
+  color: #dce8f8;
+  background: transparent;
+}
+
+.scan-control input::placeholder {
+  color: #4f6077;
+}
+
+.scan-control button:disabled {
+  filter: grayscale(.55);
+}
+
+.error {
+  color: #ff9cae;
+  background: rgba(255, 85, 112, .11);
+  border: 1px solid rgba(255, 85, 112, .22);
+}
+
+.analysis-result {
+  border-color: #294366;
+  background:
+    linear-gradient(135deg, rgba(47, 125, 246, .09), rgba(49, 231, 161, .04)),
+    #0a1421;
+}
+
+.analysis-result>div span {
+  color: #7085a0;
+}
+
+.analysis-result>div strong {
+  color: #edf5ff;
+}
+
+.indicators span {
+  color: #ffd18d;
+  background: rgba(255, 182, 77, .11);
+  border: 1px solid rgba(255, 182, 77, .16);
+}
+
+.source-list div {
+  border: 1px solid #18263a;
+  background: #0a1421;
+}
+
+.source-list span {
+  color: #85a0bf;
+}
+
+.source-list strong,
+.table-row>div strong {
+  color: #dfeafa;
+}
+
+.filters button {
+  color: #73869f;
+}
+
+.filters button.active {
+  color: #77b3ff;
+  background: rgba(47, 125, 246, .14);
+}
+
+.table-row {
+  border-top-color: #1b293d;
+}
+
+.table-head {
+  color: #647891;
+  background: #0a1421;
+}
+
+.severity-critical {
+  color: #ff7a90;
+}
+
+.severity-high {
+  color: #ffc06f;
+}
+
+.severity-medium {
+  color: #79adff;
+}
+
+.severity-low {
+  color: #59edb6;
+}
+
+.status-open {
+  color: #ff91a5;
+  background: rgba(255, 85, 112, .13);
+}
+
+.status-investigating {
+  color: #ffc875;
+  background: rgba(255, 182, 77, .13);
+}
+
+.status-contained {
+  color: #68edba;
+  background: rgba(49, 231, 161, .12);
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    background: linear-gradient(180deg, #101b2b, #070d16);
+  }
+
+  main {
+    background:
+      linear-gradient(180deg, rgba(8, 15, 26, .94), rgba(5, 9, 16, .98)),
+      url("/cyber-hacker.svg") right top / 540px auto no-repeat;
+  }
+
+  .hero {
+    padding: 22px 20px;
+    background:
+      linear-gradient(90deg, rgba(7, 16, 28, .97), rgba(7, 16, 28, .72)),
+      url("/cyber-hacker.svg") right center / cover no-repeat;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+}
+}

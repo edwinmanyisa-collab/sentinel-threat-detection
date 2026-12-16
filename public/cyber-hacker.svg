@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07111f"/>
+      <stop offset=".55" stop-color="#0b1728"/>
+      <stop offset="1" stop-color="#06110d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#12f7a6" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#12f7a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0v44" fill="none" stroke="#24ffad" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <rect width="900" height="520" fill="url(#grid)"/>
+  <circle cx="690" cy="235" r="270" fill="url(#glow)"/>
+  <g fill="none" stroke="#42ffc1" stroke-opacity=".28">
+    <path d="M40 90h190l42 42h170"/>
+    <path d="M32 402h260l58-58h140"/>
+    <circle cx="222" cy="90" r="5" fill="#42ffc1"/>
+    <circle cx="292" cy="402" r="5" fill="#42ffc1"/>
+  </g>
+  <g transform="translate(515 55)">
+    <path d="M102 370c-19-78-2-126 48-148 60-26 129 5 143 67 8 37-4 71-30 98l-18 67H135z" fill="#05090f"/>
+    <path d="M111 116c17-59 61-91 111-91 61 0 112 45 119 109l-22 81c-19 45-54 68-98 68-48 0-85-27-101-77z" fill="#091019" stroke="#1fffa4" stroke-opacity=".48" stroke-width="3"/>
+    <path d="M110 133c23-62 70-91 124-80 36 7 66 29 84 62-43-21-81-25-115-12-30 11-60 21-93 30z" fill="#020609"/>
+    <path d="M133 175l82-26 84 20-24 49-59-13-57 16z" fill="#05090f" stroke="#23f8ab" stroke-width="5"/>
+    <path d="M154 183l41-11m64 1 36 9" stroke="#64ffd1" stroke-width="8" stroke-linecap="round"/>
+    <path d="M220 197l-10 42 28 2" fill="none" stroke="#1ddf98" stroke-width="4"/>
+    <path d="M178 263c31 23 67 23 98 0" fill="none" stroke="#1ddf98" stroke-width="4"/>
+    <path d="M80 374c25-41 67-63 116-58h61c54-2 96 19 121 64l43 94H30z" fill="#05090f" stroke="#1fffa4" stroke-opacity=".32" stroke-width="3"/>
+    <path d="M143 365l76 57 83-58" fill="none" stroke="#1fffa4" stroke-opacity=".45" stroke-width="4"/>
+  </g>
+  <g fill="#42ffc1" font-family="monospace" font-size="17" opacity=".62">
+    <text x="44" y="150">ACCESS 0x7F // ENCRYPTED</text>
+    <text x="44" y="177">SCAN: 192.168.5.41</text>
+    <text x="44" y="204">THREAT INDEX: 82</text>
+    <text x="44" y="452">[ LIVE INTELLIGENCE FEED ]</text>
+  </g>
+</svg>
